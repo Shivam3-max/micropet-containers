@@ -1,0 +1,15 @@
+node_modules
+.next
+.env*
+!.env.example
+.data
+next-env.d.ts
+*.tsbuildinfo
+
+# raw working material, not used by the site
+/photos
+/film
+/attic
+/data/iso-mci.jpg
+/data/range-to-confirm.csv
+.DS_Store

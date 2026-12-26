@@ -1,0 +1,1 @@
+import type {Metadata} from 'next';import Banner from '@/components/Banner';import Compare from '@/components/Compare';export const metadata:Metadata={title:'Compare products'};export default function P(){return <><Banner s="compare" size="slim" h="Compare" p="Up to four products, drawn to one scale. Rows that differ are marked."/><Compare/></>;}

@@ -1,0 +1,1 @@
+import type {MetadataRoute} from 'next';/* Prototype: keep it out of search until SITE_LIVE=1 */export default function robots():MetadataRoute.Robots{return process.env.SITE_LIVE==='1'?{rules:{userAgent:'*',allow:'/',disallow:'/api/'},sitemap:`${process.env.SITE_URL}/sitemap.xml`}:{rules:{userAgent:'*',disallow:'/'}};}

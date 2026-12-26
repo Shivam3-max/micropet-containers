@@ -1,0 +1,1 @@
+import Link from 'next/link';export default function N(){return <div className="wrap" style={{padding:'120px var(--pad)'}}><h1>That page is not here</h1><p className="lede">It may have moved with the new site.</p><p style={{marginTop:24}}><Link className="btn" href="/products">Browse products</Link></p></div>;}
